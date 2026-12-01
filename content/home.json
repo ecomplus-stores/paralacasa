@@ -4,7 +4,12 @@
   "sections": [
     {
       "type": "banners-grid",
-      "banners": []
+      "banners": [
+        {
+          "img": "/img/uploads/ecom-plus-special-sale-70-1576-x-1136-2-.png",
+          "link": "https://www.paralacasa.com.br/pages/sale"
+        }
+      ]
     },
     {
       "type": "banners-grid",
