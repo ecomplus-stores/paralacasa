@@ -4,13 +4,7 @@
   "sections": [
     {
       "type": "banners-grid",
-      "banners": [
-        {
-          "img": "/img/uploads/ecom-plus-black-friday-2026-70-off-1576-x-1136-38-.jpg",
-          "link": "https://www.paralacasa.com.br/pages/sale",
-          "alt": "Black Friday 2026 Para la Casa | Sale com até 70% OFF em mesa posta e decoração."
-        }
-      ]
+      "banners": []
     },
     {
       "type": "banners-grid",
