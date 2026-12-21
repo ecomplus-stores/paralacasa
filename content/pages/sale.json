@@ -1,52 +1,7 @@
 {
-  "title": "Special SALE Dezembro | Sua wish list com até 70% OFF",
-  "body": "\n\n<!--StartFragment-->\n\n**Special Sale | Dezembro**\n\nDezembro chega com uma seleção especial de peças que fazem a diferença à mesa e na decoração da casa.\n\nLouças, taças, talheres, objetos e detalhes que despertam o desejo de renovar, compor e receber. Uma curadoria especial com até **70% OFF** para encontrar aquela peça que estava na sua wish list — ou descobrir uma nova favorita.\n\nA seleção é limitada e algumas peças já estão nas últimas unidades.\n\n**Descubra a Special Sale e escolha suas favoritas.**\n\n* Até **70% OFF** em produtos selecionados.\n* **+5% OFF** no pagamento via PIX.\n* **Frete grátis** nas compras a partir de R$ 599,00.\n\n**Escolha suas peças, aproveite os descontos e finalize seu pedido antes que os estoques acabem!** As melhores oportunidades têm disponibilidade limitada.\n\n*Descontos não cumulativos. Cupons de desconto suspensos durante o período promocional.*\n\n<!--EndFragment-->",
+  "title": "Special SALE Dezembro | ENCERRADA",
+  "body": "<!--StartFragment-->\n\n**Special Sale | Dezembro. ENCERRADA**",
   "sections": [
-    {
-      "type": "banners-grid",
-      "banners": [
-        {
-          "img": "/img/uploads/ecom-plus-sale-1576-x-1136-39-.jpg"
-        }
-      ]
-    },
-    {
-      "type": "banners-grid",
-      "banners": [
-        {
-          "img": "/img/uploads/ecom-plus-talheres-40-527-x-515-px-30-.jpg",
-          "link": "https://www.paralacasa.com.br/faqueiros/"
-        },
-        {
-          "img": "/img/uploads/ecom-plus-gifts-sale-30-.jpg",
-          "link": "https://www.paralacasa.com.br/gifts"
-        },
-        {
-          "img": "/img/uploads/ecom-plus-jg-amer-60-527-x-515-px-30-.jpg",
-          "link": "https://www.paralacasa.com.br/jogos-americanos/"
-        }
-      ]
-    },
-    {
-      "type": "banners-grid",
-      "banners": [
-        {
-          "img": "/img/uploads/ecom-plus-tacas-e-copos-527-x-515-px-30-sale.jpg",
-          "link": "https://www.paralacasa.com.br/tacas-e-copos/",
-          "alt": "Taças e copos para servir e receber com descontos especiais na Black Friday 2026 | Para la Casa"
-        },
-        {
-          "img": "/img/uploads/ecom-plus-vasos-527-x-515-px-30-.jpg",
-          "link": "https://www.paralacasa.com.br/vasos/",
-          "alt": "Décor em nossa curadoria | Para la Casa"
-        },
-        {
-          "img": "/img/uploads/ecom-plus-objetos-527-x-515-px-30-.jpg",
-          "link": "https://www.paralacasa.com.br/objetos/",
-          "alt": "Objetos decorativos para casa com até 50%  | Para la Casa"
-        }
-      ]
-    },
     {
       "type": "extra-page",
       "enabled": true
@@ -57,6 +12,6 @@
       "sort": "offers"
     }
   ],
-  "meta_title": "Special Sale Dezembro | Até 70% OFF – Para la casa",
-  "meta_description": "Descubra a Special Sale Para la casa: louças, taças, talheres e décor com até 70% OFF. Peças especiais, últimas unidades e estoques limitados. Aproveite!"
+  "meta_title": "Special Sale Dezembro. ENCERRADA.",
+  "meta_description": ""
 }
